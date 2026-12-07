@@ -66,18 +66,6 @@ The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
   settings screen links straight to it. Without it the app falls back to inexact
   alarms plus a 15-minute safety-net check.
 
-## Data sources
-
-| Purpose | Source | Notes |
-|---|---|---|
-| Calendar, results, qualifying, sprint, standings | [Jolpica](https://api.jolpi.ca/ergast/f1/) | Free, Ergast-compatible, no key |
-| Future calendars (2027+) and circuit offsets | [OpenF1](https://api.openf1.org/) | Free historical tier, no key; CC BY-NC-SA 4.0 |
-| Live timing | F1 public live-timing hub (`livetiming.formula1.com`) | Free, unauthenticated, **undocumented** |
-| Live session descriptor | `livetiming.formula1.com/static/SessionInfo.json` | Free |
-
-All sources are unofficial and can change or disappear without notice. See
-`docs/DATA_SOURCES.md` for the exact endpoints, payload traps (sprints typed as
-`Race`, negative GMT offsets) and failure behaviour.
 
 ## Project layout
 
